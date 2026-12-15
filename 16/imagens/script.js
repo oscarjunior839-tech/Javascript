@@ -31,5 +31,6 @@ function contar() {
         }
 
         res.innerHTML += '🛌'
+        
     }
 }
