@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisador de números</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Analisador de números</h1>
+    </header>
+    <section>
+        <div>
+          numero( entre 1 e 1000):
+           <input type="number" name="numero" id="numero" min="1" max="1000">
+           <input type="button" value="Adicionar" id="btn" onclick="adicionar()">
+           <br>
+           <select name="lista" id="lista" size="10"></select>
+           <br>
+            <input type="button" value="Finalizar" id="final" onclick="somar()">
+        </div>
+
+        <div id="res">
+            
+         </div>
+    </section>
+    <footer>
+        <p>&copy;Oscar junior</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
